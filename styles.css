@@ -1,0 +1,134 @@
+/* Variáveis para facilitar a manutenção das cores */
+:root {
+    --primary-color: #8A51FC;
+    --secondary-color: #772fd3;
+    --bg-color: #f4f4f4;
+    --text-dark: #555555;
+    --text-light: #777777;
+    --white: #ffffff;
+    --border-color: #bbbbbb;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+    outline: none;
+}
+
+body {
+    background-color: rgba(105, 105, 66, 0.562);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh; /* Garante que o fundo ocupe a tela toda */
+    padding: 20px;
+}
+
+.logo {
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 30px;
+}
+
+main {
+    width: 100%;
+    max-width: 400px; /* Melhor para responsividade em celulares menores */
+    background: var(--bg-color);
+    border-radius: 20px;
+    padding: 40px 24px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); /* Sombra para dar profundidade */
+}
+
+label {
+    display: block;
+    color: var(--text-light);
+    font-weight: 400;
+    font-size: 14px;
+    margin-bottom: 8px; /* Separando um pouco a label do campo */
+}
+
+select, input {
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    height: 48px;
+    width: 100%;
+    margin-bottom: 24px;
+    padding-left: 18px;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--text-dark);
+    transition: border-color 0.3s ease; /* Transição suave ao focar */
+}
+
+select {
+    cursor: pointer; /* Indica que o select é clicável */
+}
+
+/* Efeito de foco profissional nos inputs */
+select:focus, input:focus {
+    border-color: rgb(255, 255, 255);
+}
+
+button { 
+    border-radius: 5px;
+    background: rgb(0, 0, 0);
+    width: 100%;
+    border: none;
+    height: 48px;
+    color: var(--white);
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.3s ease; /* Suaviza o efeito de hover */
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+button:active {
+    opacity: 0.6;
+}
+
+section {
+    border: 1px solid rgb(0, 0, 0);
+    border-radius: 20px;
+    margin-top: 36px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.currency-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.toconvert-img, .currency-img {
+    height: 50px;
+    width: 50px;
+    object-fit: contain; /* Evita que a imagem distorça */
+}
+
+.arrow-img {
+    margin: 20px 0;
+    height: 30px;
+}
+
+.currency, .currency-to-confert {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text-light);
+}
+
+.currency-value, .currency-value-to-convert {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-dark);
+}
